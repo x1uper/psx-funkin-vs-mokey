@@ -12,6 +12,8 @@ all: \
 	iso/characters/gf/main.arc \
 	iso/characters/gf/speaker.tim \
 	iso/stages/week1/back.arc \
+	iso/stages/whitebackground/back.arc \
+	iso/characters/mokey/main.arc \
 
 iso/%.tim: iso/%.png
 	tools/funkintimpak/funkintimpak $@ $<
@@ -33,6 +35,10 @@ iso/characters/gf/main.arc: iso/characters/gf/gf0.tim iso/characters/gf/gf1.tim 
 
 # Week 1
 iso/stages/week1/back.arc: iso/stages/week1/back0.tim iso/stages/week1/back1.tim
+
+# Mokey
+iso/characters/mokey/main.arc: iso/characters/mokey/idle0.tim iso/characters/mokey/idle1.tim iso/characters/mokey/left.tim iso/characters/mokey/down.tim iso/characters/mokey/up.tim iso/characters/mokey/right.tim
+iso/stages/whitebackground/back.arc: iso/stages/whitebackground/back0.tim iso/stages/whitebackground/back1.tim
 
 clean:
 	echo "Cleaning .arc and .tim files:"

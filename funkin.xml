@@ -62,6 +62,13 @@
 				<file name = "1.4n.cht" type = "data" source = "iso/songs/tutorial/tutorial.cht"/>
 				<file name = "1.4h.cht" type = "data" source = "iso/songs/tutorial/tutorial-hard.cht"/>
 			</dir>
+			<!-- Mokey week 2 assets -->
+			<dir name = "week2">
+				<file name = "back1.arc" type = "data" source = "iso/stages/whitebackground/back.arc"/>
+				<file name = "2.1e.cht" type = "data" source = "iso/songs/boy/boy-easy.cht"/>
+				<file name = "2.1n.cht" type = "data" source = "iso/songs/boy/boy.cht"/>
+				<file name = "2.1h.cht" type = "data" source = "iso/songs/boy/boy-hard.cht"/>
+			</dir>
 			<!-- Character assets -->
 			<dir name = "char">
 				<!-- Boyfriend assets -->
@@ -72,6 +79,10 @@
 				<!-- Dad assets -->
 				<file name = "dad.chr" type = "data" source = "iso/characters/dad/dad.chr"/>
 				<file name = "dad.arc" type = "data" source = "iso/characters/dad/main.arc"/>
+
+				<!-- Mokey characters -->
+				<file name = "mokey.chr" type = "data" source = "iso/characters/mokey/mokey.chr"/>
+				<file name = "mokey.arc" type = "data" source = "iso/characters/mokey/main.arc"/>
 
 				<!-- Girlfriend assets -->
 				<file name = "gf.chr" type = "data" source = "iso/characters/gf/gf.chr"/>
@@ -104,6 +115,7 @@
 				<file name = "menu.mus" type = "xa" source = "iso/songs/menu.mus"/>
 				<file name = "week1a.mus" type = "xa" source = "iso/songs/week1a.mus"/>
 				<file name = "week1b.mus" type = "xa" source = "iso/songs/week1b.mus"/>
+				<file name = "mk1.mus" type = "xa" source = "iso/songs/mk1.mus"/>
 			</dir>
 			
 			<!-- Dummy sectors -->
