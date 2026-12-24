@@ -58,3 +58,18 @@
 		
 		StageId_Tutorial, 0
 	},
+	{ //StageId_Boy
+		//Characters
+		{"\\CHAR\\BF.CHR;1", 	FIXED_DEC(60,1),  	FIXED_DEC(100,1)},
+		{"\\CHAR\\MOKEY.CHR;1", FIXED_DEC(-120,1),  FIXED_DEC(100,1)},
+		{"\\CHAR\\GF.CHR;1",  FIXED_DEC(0,1), 	FIXED_DEC(-10,1)},
+		
+		//Stage background
+		Back_Boy_New,
+		
+		//Song info
+		2, 1,
+		XA_Boy, 0,
+		
+		StageId_Boy, 0
+	},
